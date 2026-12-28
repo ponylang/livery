@@ -13,7 +13,7 @@
   "deps": [
     {
       "locator": "github.com/ponylang/mare.git",
-      "version": "0.13.0"
+      "version": "0.13.1"
     },
     {
       "locator": "github.com/ponylang/templates.git",
@@ -21,7 +21,7 @@
     },
     {
       "locator": "github.com/ponylang/hobby.git",
-      "version": "0.20.0"
+      "version": "1fd286e6ed89dae2d24462ad12678d6329c0e132"
     }
   ]
 }
